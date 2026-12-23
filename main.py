@@ -3,7 +3,10 @@
 import os
 from pathlib import Path
 
-ENTRY_TEXT = "hey. it's your chipped blue mug. it's 3:07, I've been empty since 11, and Dave's refilled his Stanley twice — I'm begging. One more coffee?"
+THE_SENDER = "hey. it's your chipped blue mug."
+THE_COMPLAINT = "it's 3:07, I've been empty since 11, and Dave's refilled his Stanley twice"
+THE_PLEA = "I'm begging. One more coffee?"
+ENTRY_TEXT = f"{THE_SENDER} {THE_COMPLAINT} — {THE_PLEA}"
 
 
 def main() -> None:
